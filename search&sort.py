@@ -75,7 +75,7 @@ def binary_search(s_v,numbers):
     last = len(numbers) -1
     found = False
 
-    while first <= numbers and found == False:
+    while first <= last and found == False:
 
         mid = (first+last) //2
 

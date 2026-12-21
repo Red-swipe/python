@@ -1,0 +1,19 @@
+#Insertion sort
+
+
+print("Insertion sort")
+print("--------------")
+
+
+
+
+numbers = [12, 7, 19, 4, 15]
+
+
+for x in range(1, len(numbers)):    
+    current_nod = numbers[x]
+    j = x-1
+    if numbers[j] > numbers[x]:
+        temp = numbers[j]
+        numbers[j] = numbers[x]
+        numbers[x] = temp
